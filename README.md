@@ -6,7 +6,8 @@
 - AI Help button will give you chat based interface on Leetcode
 
 ## Author
-Harshikant Dubey
+Neeraj Sah
+
 - [Author Website]()
 - [Author Github]()
 - [Project Repository]()
